@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Le Bistro — მენიუ</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --color-wine: #5c1a23;
+      --color-wine-deep: #431219;
+      --color-cream: #f6f1e7;
+      --color-paper: #fdfaf2;
+      --color-ink: #2e2a26;
+      --color-muted: #6e645a;
+      --color-line: #ddd2bf;
+    }
+  </style>
+</head>
+<body class="bg-cream text-ink">
+  <header class="bg-wine px-6 py-4 text-paper">
+    <p class="text-2xl font-bold">Le Bistro</p>
+  </header>
+
+  <main class="p-6">
+    <h1 class="mb-6 text-3xl font-bold">მენიუ</h1>
+
+    <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+      <article class="overflow-hidden rounded-md border border-line bg-paper">
+        <img class="h-48 w-full object-cover" src="https://srmsapi.stepacademy.ge/images/french-onion-soup.jpg" alt="French Onion Soup — ხახვის სუპი">
+        <div class="p-4">
+          <h2 class="mb-2 text-xl font-bold">French Onion Soup</h2>
+          <p class="text-lg font-bold text-wine">$14.50</p>
+        </div>
+      </article>
+
+      <article class="overflow-hidden rounded-md border border-line bg-paper">
+        <img class="h-48 w-full object-cover" src="https://srmsapi.stepacademy.ge/images/coq-au-vin.jpg" alt="Coq au Vin — ქათამი წითელ ღვინოში">
+        <div class="p-4">
+          <h2 class="mb-2 text-xl font-bold">Coq au Vin</h2>
+          <p class="text-lg font-bold text-wine">$32</p>
+        </div>
+      </article>
+
+      <article class="overflow-hidden rounded-md border border-line bg-paper">
+        <img class="h-48 w-full object-cover" src="https://srmsapi.stepacademy.ge/images/creme-brulee.jpg" alt="Crème Brûlée — ვანილის კრემი">
+        <div class="p-4">
+          <h2 class="mb-2 text-xl font-bold">Crème Brûlée</h2>
+          <p class="text-lg font-bold text-wine">$13</p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="px-6 py-4 text-sm text-muted">
+    <p>Le Bistro · სასწავლო პროექტი</p>
+  </footer>
+</body>
+</html>
